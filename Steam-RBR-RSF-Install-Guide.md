@@ -1,6 +1,7 @@
 # Installing RSF RBR on Linux via Steam
 
 *A guide to getting Richard Burns Rally running through the RallySimFans launcher on Linux*
+
 *December 2026*
 
 ## Prerequisites
